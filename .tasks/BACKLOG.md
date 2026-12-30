@@ -2,14 +2,14 @@
 
 ## TASK-232: Shorten the frozen list of old code-standard findings
 **Priority:** P3 | **Tags:** setup
-**Updated:** 2026-12-30 09:09
+**Updated:** 2026-12-30 21:24
 
-TASK-231 froze 317 old findings. Bring them down in small pull requests, one area at a time, without changing behaviour.
+TASK-231 froze 322 old findings. Bring them down in small pull requests, one area at a time, without changing behaviour.
 
 | Where | Findings |
 | --- | --- |
 | `eslint-suppressions.json` | complexity 47, functions over the length limit 37, `require-await` 36, nested ternaries 27, more than 4 parameters 16, unnecessary conditions 10, nesting 2, `await-thenable` 2, a non-exhaustive switch 1 |
-| `code-standard-baseline.json` | nano-functions 106, comments 33 |
+| `code-standard-baseline.json` | nano-functions 111, comments 33 |
 | `callDepthExceptions` | `run-service.ts` 7, `pipeline-workflow.ts` 11 (limit 5) |
 
 - The non-exhaustive switch and the unnecessary conditions first: they can hide real bugs.

@@ -18,7 +18,7 @@ survivor** rather than left as a pair to reconcile.
 ## 2026-12-30 — The shared code standard applies, with old findings frozen
 
 **Context:** the user's projects now share one standard, `docs/AI_CODE_STANDARD.md`, whose
-checks fail the lint. Isotopy had 317 findings against it.
+checks fail the lint. Isotopy had 322 findings against it.
 
 **Decision:** the rules are errors for new code from day one. What was already there is
 frozen per file, in `eslint-suppressions.json` and `code-standard-baseline.json`, and those
