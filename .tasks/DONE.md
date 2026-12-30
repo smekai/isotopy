@@ -1,5 +1,19 @@
 # Done
 
+## TASK-231: Shared code standard: limits and checks, with the old findings frozen
+**Priority:** P2 | **Tags:** setup
+**Updated:** 2026-12-30 09:09
+
+The user's projects share one code standard. Bring it into Isotopy as errors for new code: size limits, typed lint, no nano-functions, short call chains, no comments except `WHY:` notes, guides that name real paths. Rules A1–A9 stay. No product source changes.
+
+### Plan
+
+- The limits, typed lint and the checks of `scripts/code-standard/` are errors in `pnpm lint`; `pnpm check:all` runs every gate but build and e2e.
+- 317 old findings are frozen per file and may only go down (TASK-232). Product source is unchanged.
+- Exceptions and why: `docs/decisions.md`, 2026-12-30.
+- `noImplicitOverride`, `noImplicitReturns` and `noFallthroughCasesInSwitch` are on; they found nothing.
+
+---
 ## TASK-228: A production deploy is checked by the QA Engineer afterwards and can be rolled back to an earlier ref
 **Priority:** P1 | **Tags:** server, ui, core
 **Updated:** 2026-11-18 13:32

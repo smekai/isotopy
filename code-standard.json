@@ -1,0 +1,20 @@
+{
+  "roots": ["packages/*/src"],
+  "exemptReturnTypes": ["CSSProperties"],
+  "callDepthExceptions": {
+    "packages/server/src/services/run/run-service.ts": 7,
+    "packages/server/src/workflow/pipeline-workflow.ts": 11
+  },
+  "guides": {
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "docs/AI_CODE_STANDARD.md",
+      "docs/architecture.md",
+      "docs/testing.md",
+      ".claude/skills/validate-code/SKILL.md"
+    ],
+    "folders": ["packages", "docs", "scripts", ".agents", ".claude", ".github", ".tasks"],
+    "untracked": [".tasks"]
+  }
+}

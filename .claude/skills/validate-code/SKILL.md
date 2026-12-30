@@ -28,6 +28,7 @@ Then, conditionally:
 | Run this | When |
 |---|---|
 | `pnpm --filter @isotopy/ui e2e` | any UI structural change |
+| `pnpm exec eslint . --prune-suppressions`, or `check-comments.cjs` / `check-call-shape.cjs` with `--update-baseline` | lint says a frozen count is higher than what is left; a count never goes up |
 | `pnpm gen:skills` (commit the output) | you edited a `gen:` block in `docs/architecture.md` or a persona under `domain/skills/personas/` |
 | the `run-app` skill | the change is only provable in the running app — a new endpoint, a screen, a storage path |
 
@@ -60,7 +61,7 @@ Grep your diff for `//`, `/*` and `*`. For **every** surviving comment in a
 `src/` file, one of these must be true, or it goes:
 
 - it is a one-line pointer at genuinely intricate *local* logic — a subtle regex,
-  a protocol quirk, a platform workaround right at the line;
+  a protocol quirk, a platform workaround right at the line — and starts with `WHY:`;
 - it is in a test (tests may explain themselves freely).
 
 Everything else is deleted, and the content it carried goes to one of two places:

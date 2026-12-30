@@ -3,7 +3,7 @@ import { ESLint } from "eslint";
 import { expect, test } from "vitest";
 import { REPO_ROOT } from "../../src/paths.ts";
 
-const SERVICE_FILE = path.join(REPO_ROOT, "packages", "server", "src", "services", "reporting.ts");
+const SERVICE_FILE = path.join(REPO_ROOT, "packages", "server", "src", "app.ts");
 
 test("source that writes to the console fails lint, so a failure goes through the Logger seam", async () => {
   // Arrange

@@ -1,0 +1,523 @@
+{
+  "packages/server/src/config.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/server/src/domain/rules/closeout.ts": {
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/domain/rules/run-changes.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/server/src/domain/rules/run-seeding.ts": {
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/domain/rules/stage-context.ts": {
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/claude-code.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/claude-protocol.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/codex-protocol.ts": {
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/codex.ts": {
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/cursor-protocol.ts": {
+    "complexity": {
+      "count": 2
+    },
+    "max-lines-per-function": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/cursor.ts": {
+    "complexity": {
+      "count": 1
+    },
+    "max-depth": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/engines/subprocess.ts": {
+    "complexity": {
+      "count": 2
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/repository/json-record-repository.ts": {
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/repository/run-repository.ts": {
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/routes/automation.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/routes/engines.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/routes/milestones.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/routes/orchestrations.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/routes/runs.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/schemas/settings-file.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    }
+  },
+  "packages/server/src/schemas/stage-wait.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/consumers/closeout-consumer.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/consumers/pull-request-consumer.ts": {
+    "@typescript-eslint/require-await": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/milestone-service.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/orchestration-service.ts": {
+    "@typescript-eslint/require-await": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 3
+    },
+    "max-lines-per-function": {
+      "count": 1
+    },
+    "max-params": {
+      "count": 3
+    }
+  },
+  "packages/server/src/services/production-releases.ts": {
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/run/run-engine-readiness.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/run/run-service.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 2
+    },
+    "max-lines-per-function": {
+      "count": 1
+    },
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/schedule-service.ts": {
+    "max-params": {
+      "count": 1
+    }
+  },
+  "packages/server/src/services/task-board-adapter.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    },
+    "@typescript-eslint/require-await": {
+      "count": 4
+    }
+  },
+  "packages/server/src/utils/directory-browser.ts": {
+    "no-nested-ternary": {
+      "count": 2
+    }
+  },
+  "packages/server/src/workflow/pipeline-workflow.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 2
+    },
+    "@typescript-eslint/require-await": {
+      "count": 13
+    },
+    "complexity": {
+      "count": 2
+    },
+    "max-depth": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/server/src/workflow/stage-execution.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 3
+    },
+    "max-lines-per-function": {
+      "count": 4
+    },
+    "max-params": {
+      "count": 5
+    }
+  },
+  "packages/server/test/checks/bundled-skills.check.ts": {
+    "@typescript-eslint/await-thenable": {
+      "count": 2
+    },
+    "@typescript-eslint/require-await": {
+      "count": 3
+    }
+  },
+  "packages/server/test/checks/orchestrate-assignment.check.ts": {
+    "@typescript-eslint/require-await": {
+      "count": 4
+    }
+  },
+  "packages/ui/src/App.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 3
+    }
+  },
+  "packages/ui/src/components/FolderPicker.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/LimitModal.tsx": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 2
+    }
+  },
+  "packages/ui/src/components/MilestoneDashboard.tsx": {
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/PipelineDropdown.tsx": {
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/ProjectDrawer.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/ProjectSwitcher.tsx": {
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/RunCard.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/RunStatusBar.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/StageNode.tsx": {
+    "max-params": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 2
+    }
+  },
+  "packages/ui/src/components/TeamController.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/VoiceControls.tsx": {
+    "no-nested-ternary": {
+      "count": 3
+    }
+  },
+  "packages/ui/src/components/home/HomeComposer.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/run/ArtifactsPanel.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 4
+    }
+  },
+  "packages/ui/src/components/run/ChatPanel.tsx": {
+    "complexity": {
+      "count": 2
+    }
+  },
+  "packages/ui/src/components/run/FileReadingPane.tsx": {
+    "no-nested-ternary": {
+      "count": 2
+    }
+  },
+  "packages/ui/src/components/run/MilestonePlanPanel.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 2
+    }
+  },
+  "packages/ui/src/components/run/PreviewPanel.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/run/RunTabs.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/schedule/ScheduleModal.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/setup/AutomationSection.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/setup/EngineConnection.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/setup/EngineModelPicker.tsx": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/components/setup/EngineStatusCard.tsx": {
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    },
+    "no-nested-ternary": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useAutomation.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useMilestones.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useOrchestration.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useProduct.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useProjectCollection.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useRunEvents.ts": {
+    "max-lines-per-function": {
+      "count": 2
+    }
+  },
+  "packages/ui/src/hooks/useSchedules.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/hooks/useSettings.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/orchestration.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/run-events.ts": {
+    "@typescript-eslint/switch-exhaustiveness-check": {
+      "count": 1
+    },
+    "complexity": {
+      "count": 1
+    },
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/run-list.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/run-thread.ts": {
+    "complexity": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/theme.ts": {
+    "@typescript-eslint/no-unnecessary-condition": {
+      "count": 1
+    }
+  },
+  "packages/ui/src/transcript.ts": {
+    "max-lines-per-function": {
+      "count": 1
+    }
+  },
+  "packages/ui/test/FolderPicker.comp.tsx": {
+    "@typescript-eslint/require-await": {
+      "count": 1
+    }
+  },
+  "packages/ui/test/api.comp.tsx": {
+    "@typescript-eslint/require-await": {
+      "count": 1
+    }
+  },
+  "packages/ui/test/milestone/MilestonePlanPanel.comp.tsx": {
+    "@typescript-eslint/require-await": {
+      "count": 1
+    }
+  },
+  "packages/ui/test/run/useLimitNotification.comp.tsx": {
+    "@typescript-eslint/require-await": {
+      "count": 1
+    }
+  },
+  "packages/ui/test/support/fake-project-stream.ts": {
+    "@typescript-eslint/require-await": {
+      "count": 3
+    }
+  },
+  "packages/ui/test/support/fake-run-stream.ts": {
+    "@typescript-eslint/require-await": {
+      "count": 3
+    }
+  }
+}
