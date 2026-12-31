@@ -1,8 +1,8 @@
 {
-  "version": 3,
+  "version": 4,
   "taskplannerVersion": "2.3.0",
   "idPrefix": "TASK",
-  "nextId": 231,
+  "nextId": 233,
   "states": [
     {
       "name": "Backlog",
@@ -28,6 +28,11 @@
       "name": "Rejected",
       "fileName": "REJECTED.md",
       "order": 4
+    },
+    {
+      "name": "Recurring",
+      "fileName": "RECURRING.md",
+      "order": 5
     }
   ],
   "priorities": [

@@ -141,6 +141,20 @@ Rules for new tasks:
 The rules below are binding. The A1–A9 architecture rules live in
 [`docs/architecture.md`](docs/architecture.md).
 
+The limits every project of the user shares are in
+[`docs/AI_CODE_STANDARD.md`](docs/AI_CODE_STANDARD.md): function size, nesting, no
+nano-functions, short call chains, typed boundaries, tests. `pnpm lint` enforces them.
+
+- Old findings are frozen in `eslint-suppressions.json` and `code-standard-baseline.json`.
+  A count there only goes down: fix what you touch, then run `pnpm exec eslint . --prune-suppressions`
+  or the named script with `--update-baseline`. Never add to these files.
+- Where the two documents differ, this repository's rule wins. Today that is two rules: an
+  absent property and `undefined` are the same state, and a function that returns
+  `CSSProperties` may be short (rule A6 asks for named style builders).
+- That file and `scripts/code-standard/` are copies from the TaskPlanner repository. Change
+  them there first; folders and exceptions live in `code-standard.json`.
+- Before calling a change done, run `pnpm check:all`.
+
 ## Versioning
 
 All workspace packages (root + `packages/*`) share one version, bumped together.
@@ -179,7 +193,8 @@ rejected alternative). It does not go in the source.
 Only two kinds survive review under `src/`:
 
 - a **one-line** pointer at genuinely intricate *local* logic — a subtle regex, a
-  protocol quirk, a platform workaround on the very next line;
+  protocol quirk, a platform workaround on the very next line. It starts with `WHY:`,
+  because `pnpm lint` fails on any other comment;
 - anything under `packages/*/test/`, which may explain itself freely.
 
 Do **not** write:

@@ -15,6 +15,23 @@ survivor** rather than left as a pair to reconcile.
 
 ---
 
+## 2026-12-30 — The shared code standard applies, with old findings frozen
+
+**Context:** the user's projects now share one standard, `docs/AI_CODE_STANDARD.md`, whose
+checks fail the lint. Isotopy had 322 findings against it.
+
+**Decision:** the rules are errors for new code from day one. What was already there is
+frozen per file, in `eslint-suppressions.json` and `code-standard-baseline.json`, and those
+counts only go down. Two rules of this repository stand against the standard: absent and
+`undefined` stay one state (2026-07-29), and short functions that return `CSSProperties`
+stay, because A6 asks for named style builders. The limits are in the Architect skill of
+this repository, not in the shared block, so the shipped Architect persona is unchanged.
+
+**Rejected:** fixing everything at once, a large change to a working product with nothing
+for its users; and warnings instead of errors, which nobody would read.
+
+---
+
 ## 2026-11-18 — Production is checked by an agent that only reads, and rolled back by redeploying an earlier commit
 
 **Context:** after a production deploy Isotopy only polled a health URL. On ShareTravel that URL

@@ -28,6 +28,7 @@ export default tseslint.config(
       ".isotopy/**",
       ".claude/**",
       "design/**",
+      "scripts/code-standard/**",
     ],
   },
   js.configs.recommended,
@@ -117,6 +118,60 @@ export default tseslint.config(
           }),
         ),
       ],
+    },
+  },
+  {
+    // docs/AI_CODE_STANDARD.md. Old findings are frozen in eslint-suppressions.json.
+    files: ["packages/**/*.{ts,tsx}"],
+    languageOptions: {
+      parserOptions: {
+        project: ["packages/*/tsconfig.json", "packages/*/tsconfig.{test,e2e}.json"],
+        tsconfigRootDir: import.meta.dirname,
+      },
+    },
+    rules: {
+      "@typescript-eslint/no-floating-promises": ["error", { checkThenables: true }],
+      "@typescript-eslint/no-misused-promises": "error",
+      "@typescript-eslint/switch-exhaustiveness-check": "error",
+      "@typescript-eslint/no-unnecessary-condition": "error",
+      "@typescript-eslint/only-throw-error": "error",
+      "@typescript-eslint/prefer-readonly": "error",
+      "@typescript-eslint/require-await": "error",
+      "@typescript-eslint/await-thenable": "error",
+      "@typescript-eslint/use-unknown-in-catch-callback-variable": "error",
+    },
+  },
+  {
+    files: ["packages/*/src/**/*.{ts,tsx}"],
+    rules: {
+      complexity: ["error", 10],
+      "max-depth": ["error", 3],
+      "max-lines-per-function": ["error", { max: 50, skipBlankLines: true }],
+      "max-params": ["error", 4],
+      "no-nested-ternary": "error",
+    },
+  },
+  {
+    files: ["packages/*/src/**/*.tsx"],
+    rules: {
+      "max-lines-per-function": ["error", { max: 150, skipBlankLines: true }],
+    },
+  },
+  {
+    files: ["packages/{core,server}/src/**/*.ts"],
+    rules: {
+      "@typescript-eslint/consistent-type-assertions": [
+        "error",
+        { assertionStyle: "as", objectLiteralTypeAssertions: "never" },
+      ],
+    },
+  },
+  {
+    files: ["packages/*/test/**/*.{ts,tsx}", "packages/ui/e2e/**/*.ts"],
+    rules: {
+      "@typescript-eslint/no-floating-promises": "off",
+      "@typescript-eslint/no-unnecessary-condition": "off",
+      "@typescript-eslint/prefer-readonly": "off",
     },
   },
   {

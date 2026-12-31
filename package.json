@@ -1,7 +1,7 @@
 {
   "name": "isotopy",
   "private": true,
-  "version": "0.14.55",
+  "version": "0.14.57",
   "description": "Isotopy — The last mile for your ideas, turning them into working businesses",
   "repository": {
     "type": "git",
@@ -20,7 +20,8 @@
     "test:watch": "vitest --project node --project ui",
     "check": "node scripts/generate-skills.mjs --check && vitest run --project checks",
     "e2e": "pnpm --filter @isotopy/ui e2e",
-    "lint": "eslint .",
+    "lint": "eslint . && node scripts/code-standard/check-comments.cjs && node scripts/code-standard/check-guides.cjs && node scripts/code-standard/check-call-shape.cjs",
+    "check:all": "pnpm lint && pnpm typecheck && pnpm check && pnpm test",
     "lint:fix": "eslint . --fix",
     "gen:skills": "node scripts/generate-skills.mjs"
   },

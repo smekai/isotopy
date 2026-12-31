@@ -1,5 +1,22 @@
 # Backlog
 
+## TASK-232: Shorten the frozen list of old code-standard findings
+**Priority:** P3 | **Tags:** setup
+**Updated:** 2026-12-30 21:24
+
+TASK-231 froze 322 old findings. Bring them down in small pull requests, one area at a time, without changing behaviour.
+
+| Where | Findings |
+| --- | --- |
+| `eslint-suppressions.json` | complexity 47, functions over the length limit 37, `require-await` 36, nested ternaries 27, more than 4 parameters 16, unnecessary conditions 10, nesting 2, `await-thenable` 2, a non-exhaustive switch 1 |
+| `code-standard-baseline.json` | nano-functions 111, comments 33 |
+| `callDepthExceptions` | `run-service.ts` 7, `pipeline-workflow.ts` 11 (limit 5) |
+
+- The non-exhaustive switch and the unnecessary conditions first: they can hide real bugs.
+- `noPropertyAccessFromIndexSignature` is still off: 50 places in the server, 2 in the UI.
+- TASK-213 refactors the Standing team code anyway, so take its files there.
+
+---
 ## TASK-230: A project that deploys on merge gets its production check and rollback offer without pressing Deploy
 **Priority:** P1 | **Tags:** server, ui, core
 **Updated:** 2026-11-18 22:13

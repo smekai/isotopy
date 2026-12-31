@@ -232,6 +232,12 @@ of the source. When you strip or avoid a comment, that is where its content goes
   which logs it and answers `{ error }`. ESLint enforces `no-console` across
   `packages/*/src` and bans empty catches outside the UI.
 
+**Limits** (enforced by `pnpm lint`, stated in `docs/AI_CODE_STANDARD.md`): a function has at
+most 50 lines, 150 in `.tsx`, complexity 10, nesting 3 and 4 parameters. A function of 1–3
+lines that is not exported and is called once or twice is inlined, except a style builder.
+A call chain inside one file is at most 5 deep. A surviving comment starts with `WHY:`.
+Old findings are frozen per file and only go down.
+
 **Verify a change** (from the repo root, shell-neutral):
 
 ```
